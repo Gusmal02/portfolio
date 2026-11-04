@@ -183,7 +183,9 @@
     { es: { t: "Fraude IEEE-CIS", d: "Fraude en e-commerce (IEEE-CIS): arquitectura neuro-simbólica en 3 capas (Isolation Forest + LightGBM) para minimizar falsos positivos." },
       en: { t: "IEEE-CIS Fraud", d: "E-commerce fraud (IEEE-CIS): 3-layer neuro-symbolic architecture (Isolation Forest + LightGBM) to minimize false positives." }, tag: "Fraude · ML", link: "https://github.com/Gusmal02/prevencion-fraude-neurosimbolico" },
     { es: { t: "AML Monitor", d: "Pipeline AML/CFT de monitoreo transaccional: capas basadas en reglas + K-Means no supervisado + DevSecOps con tests y CI." },
-      en: { t: "AML Monitor", d: "AML/CFT transaction monitoring pipeline: rule-based layers + unsupervised K-Means + DevSecOps with tests and CI." }, tag: "AML · Fintech", link: "https://github.com/Gusmal02/prevencion_lavado_dinero" }
+      en: { t: "AML Monitor", d: "AML/CFT transaction monitoring pipeline: rule-based layers + unsupervised K-Means + DevSecOps with tests and CI." }, tag: "AML · Fintech", link: "https://github.com/Gusmal02/prevencion_lavado_dinero" },
+    { es: { t: "CloudPath ES", d: "Simulador de estudio y arquitecturas cloud en español: 130+ preguntas (AWS, GCP, Azure), canvas drag & drop y análisis What-If con IA local sin API key." },
+      en: { t: "CloudPath ES", d: "Cloud study and architecture simulator in Spanish: 130+ questions (AWS, GCP, Azure), drag & drop canvas, and local AI What-If analysis — no API key." }, tag: "Educación · Cloud", link: "https://github.com/Gusmal02/cloudpath-es" }
   ];
 
   var RESEARCH = [
