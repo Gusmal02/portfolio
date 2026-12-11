@@ -1,7 +1,7 @@
 :root{
   --bg:#05070e; --bg2:#080b16; --ink:#f2f5fc; --muted:#98a1ba;
-  --c1:#35e2ff; --c2:#7c8bff;
-  --c1-rgb:53,226,255; --c2-rgb:124,139,255;
+  --c1:#d9434f; --c2:#a70b28; --c3:#e05f53; --c4:#6d1120;
+  --c1-rgb:217,67,79; --c2-rgb:167,11,40; --c3-rgb:224,95,83; --c4-rgb:109,17,32;
   --glass:rgba(255,255,255,.035);
   --line:rgba(255,255,255,.09);
   --maxw:1180px;
@@ -21,8 +21,8 @@ a{color:inherit}
 /* fondo */
 canvas#net{position:fixed;inset:0;z-index:0;opacity:.7}
 .aura{position:fixed;z-index:0;filter:blur(90px);pointer-events:none;border-radius:50%}
-.aura.a{width:60vw;height:60vw;top:-18vw;left:-12vw;background:radial-gradient(circle,rgba(var(--c2-rgb),.26),transparent 62%)}
-.aura.b{width:52vw;height:52vw;bottom:-20vw;right:-14vw;background:radial-gradient(circle,rgba(var(--c1-rgb),.18),transparent 62%)}
+.aura.a{width:60vw;height:60vw;top:-18vw;left:-12vw;background:radial-gradient(circle,rgba(var(--c3-rgb),.26),transparent 62%)}
+.aura.b{width:52vw;height:52vw;bottom:-20vw;right:-14vw;background:radial-gradient(circle,rgba(var(--c4-rgb),.34),transparent 62%)}
 .grain{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.04;mix-blend-mode:overlay;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 .vignette{position:fixed;inset:0;z-index:1;pointer-events:none;
@@ -118,7 +118,7 @@ h1 .g{background:linear-gradient(115deg,var(--c1),var(--c2));-webkit-background-
   background:linear-gradient(180deg,rgba(var(--c2-rgb),.05),transparent);padding:16px 0;white-space:nowrap}
 .marquee .track{display:inline-flex;gap:44px;animation:scrollx 30s linear infinite;will-change:transform}
 .marquee span{font-family:var(--disp);font-weight:500;font-size:14.5px;color:var(--muted);letter-spacing:-.01em;display:inline-flex;align-items:center;gap:44px}
-.marquee span::after{content:'✦';color:rgba(var(--c1-rgb),.7);font-size:11px}
+.marquee span::after{content:'✦';color:rgba(var(--c3-rgb),.8);font-size:11px}
 @keyframes scrollx{to{transform:translateX(-50%)}}
 
 /* secciones */
@@ -248,3 +248,22 @@ footer a{color:var(--c1);text-decoration:none}
   .stats b{font-size:clamp(30px,9.5vw,42px)}
   footer .container{flex-direction:column;align-items:flex-start;text-align:left}
 }
+
+/* ── RESEARCH SECTION ─────────────────────────────────── */
+#investigacion{padding:80px 0}
+.research-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:28px;margin-top:40px}
+.rcard{background:var(--card);border:1px solid var(--bdr);border-radius:18px;padding:32px;display:flex;flex-direction:column;gap:14px;transition:border-color .25s,transform .25s}
+.rcard:hover{border-color:var(--c1);transform:translateY(-3px)}
+.rcard-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.rcard-head h3{margin:0;font-size:22px;font-weight:700;color:var(--ink)}
+.rstatus{font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--c1);background:color-mix(in srgb,var(--c1) 12%,transparent);border:1px solid color-mix(in srgb,var(--c1) 30%,transparent);padding:4px 10px;border-radius:20px;white-space:nowrap}
+.rsub{margin:0;font-size:13.5px;font-weight:600;color:var(--muted);letter-spacing:.02em}
+.rdesc{margin:0;font-size:14px;color:var(--sub);line-height:1.65}
+.rmetrics{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.rmetrics li{font-size:12.5px;font-weight:500;color:var(--ink);background:var(--surface);border:1px solid var(--bdr);border-radius:8px;padding:5px 12px}
+.rlinks{display:flex;gap:10px;flex-wrap:wrap;margin-top:4px}
+.rbtn{display:inline-flex;align-items:center;font-size:13px;font-weight:600;padding:9px 18px;border-radius:10px;text-decoration:none;transition:background .2s,color .2s,border-color .2s;border:1px solid var(--bdr);color:var(--sub)}
+.rbtn:hover{border-color:var(--c1);color:var(--c1)}
+.rbtn-primary{background:var(--c1);color:#000;border-color:var(--c1)}
+.rbtn-primary:hover{background:color-mix(in srgb,var(--c1) 85%,#fff);color:#000}
+@media(max-width:600px){.research-grid{grid-template-columns:1fr}.rcard{padding:22px}.rcard-head h3{font-size:19px}}
