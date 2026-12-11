@@ -18,20 +18,16 @@
       hero_m1: "años en infraestructura TI",
       hero_m2: "tests automatizados",
       hero_m3: "detección en benchmark (Momus)",
-      hero_m4: "alerta temprana (NEURAL-RMF)",
       chip1a: "Plataformas",
-      chip2a: "Investigación",
       chip3a: "Portafolio",
       about_kick: "Quién soy",
       about_h2: "De <span class=\"g\">17 años en infraestructura</span> a plataformas de IA para ciberseguridad.",
       about_p1: "Soy <b>Gustavo Maldonado</b>, Security AI/ML Engineer en la Ciudad de México. Construyo sistemas de IA de grado producción: <b>caza de amenazas con memoria episódica</b>, <b>pentesting autónomo con auditoría inmutable</b> y <b>detección de anomalías en grafos financieros</b>.",
-      about_p2: "Aplico criterio de seguridad desde el diseño —Bandit SAST, Docker no-root, CI/CD, NIST AC-6— y tengo investigación propia en curso: alerta temprana de crisis epilépticas y detección sísmica en colaboración con el <b>NIED de Japón</b>.",
+      about_p2: "Aplico criterio de seguridad desde el diseño —Bandit SAST, Docker no-root, CI/CD, NIST AC-6— en cada plataforma que construyo.",
       about_c1t: "Ciberseguridad",
       about_c1s: "Threat hunting, pentesting, SAST, NIST AC-6, SIEM",
       about_c2t: "IA Generativa",
       about_c2s: "RAG, agentes LangGraph, Tool Calling, MCP",
-      about_c3t: "Investigación",
-      about_c3s: "NEURAL-RMF · EQ-RMF (NIED, Japón)",
       about_c4t: "Grado producción",
       about_c4s: "Docker no-root, CI/CD, Prometheus, Grafana",
       stack_kick: "Stack técnico",
@@ -61,20 +57,16 @@
       hero_m1: "years in IT infrastructure",
       hero_m2: "automated tests",
       hero_m3: "detection in benchmark (Momus)",
-      hero_m4: "early warning (NEURAL-RMF)",
       chip1a: "Platforms",
-      chip2a: "Research",
       chip3a: "Portfolio",
       about_kick: "Who I am",
       about_h2: "From <span class=\"g\">17 years in infrastructure</span> to AI platforms for cybersecurity.",
       about_p1: "I'm <b>Gustavo Maldonado</b>, a Security AI/ML Engineer in Mexico City. I build production-grade AI systems: <b>threat hunting with episodic memory</b>, <b>autonomous pentesting with immutable audit trails</b>, and <b>anomaly detection on financial graphs</b>.",
-      about_p2: "I apply security-by-design —Bandit SAST, non-root Docker, CI/CD, NIST AC-6— and I'm running my own research: early warning for epileptic crises and seismic detection in collaboration with <b>NIED (Japan)</b>.",
+      about_p2: "I apply security-by-design —Bandit SAST, non-root Docker, CI/CD, NIST AC-6— across every platform I build.",
       about_c1t: "Cybersecurity",
       about_c1s: "Threat hunting, pentesting, SAST, NIST AC-6, SIEM",
       about_c2t: "Generative AI",
       about_c2s: "RAG, LangGraph agents, Tool Calling, MCP",
-      about_c3t: "Research",
-      about_c3s: "NEURAL-RMF · EQ-RMF (NIED, Japan)",
       about_c4t: "Production-grade",
       about_c4s: "Non-root Docker, CI/CD, Prometheus, Grafana",
       stack_kick: "Technical stack",
@@ -149,27 +141,18 @@
     { es: { t: "Smart Onboarding CV", d: "Onboarding bancario: visión (MobileNetV2) + scoring + reglas. F1 0.93." },
       en: { t: "Smart Onboarding CV", d: "Banking onboarding: vision (MobileNetV2) + scoring + rules. F1 0.93." }, tag: "Vision+ML", link: "https://github.com/Gusmal02/smart-onboarding-cv" },
     { es: { t: "ACO Route Optimizer", d: "Optimización de rutas última milla con Ant Colony Optimization. +13.75%." },
-      en: { t: "ACO Route Optimizer", d: "Last-mile route optimization with Ant Colony Optimization. +13.75%." }, tag: "Optimización", link: "https://github.com/Gusmal02/ACO-Route-Optimizer" },
-    { es: { t: "NEURAL-RMF", d: "Alerta temprana de crisis epilépticas focales: ventana promedio de 47 min antes de la crisis." },
-      en: { t: "NEURAL-RMF", d: "Early warning for focal epileptic crises: average window of 47 min before onset." }, tag: "Research" },
-    { es: { t: "EQ-RMF", d: "Detección temprana de sismos en investigación colaborativa con el NIED de Japón." },
-      en: { t: "EQ-RMF", d: "Early earthquake detection, collaborative research with NIED (Japan)." }, tag: "Research" }
+      en: { t: "ACO Route Optimizer", d: "Last-mile route optimization with Ant Colony Optimization. +13.75%." }, tag: "Optimización", link: "https://github.com/Gusmal02/ACO-Route-Optimizer" }
   ];
 
   var STATS = [
     { es: { v: "17+", l: "años en infraestructura TI" }, en: { v: "17+", l: "years in IT infrastructure" } },
     { es: { v: "1,200+", l: "tests automatizados" }, en: { v: "1,200+", l: "automated tests" } },
-    { es: { v: "6/6", l: "detección en benchmark (Momus)" }, en: { v: "6/6", l: "detection in benchmark (Momus)" } },
-    { es: { v: "47 min", l: "alerta temprana (NEURAL-RMF)" }, en: { v: "47 min", l: "early warning (NEURAL-RMF)" } }
+    { es: { v: "6/6", l: "detección en benchmark (Momus)" }, en: { v: "6/6", l: "detection in benchmark (Momus)" } }
   ];
 
   var LOGROS = [
     { cat: "CARRERA", es: { t: "Especialista en Infraestructura TI", d: "Creative Service · Jun 2009 – Actualidad. 17 años gestionando entornos Windows, Linux y macOS en 500+ equipos." },
       en: { t: "IT Infrastructure Specialist", d: "Creative Service · Jun 2009 – Present. 17 years managing Windows, Linux, and macOS environments across 500+ endpoints." } },
-    { cat: "INVESTIGACIÓN", es: { t: "Colaboración con el NIED de Japón", d: "Desarrollo de EQ-RMF, sistema de detección temprana de sismos con ventanas más amplias de monitoreo." },
-      en: { t: "Collaboration with NIED (Japan)", d: "Building EQ-RMF, an early earthquake detection system with wider monitoring windows." } },
-    { cat: "INVESTIGACIÓN", es: { t: "NEURAL-RMF", d: "Sistema de alerta temprana de crisis epilépticas focales: ventana promedio de 47 minutos antes de la crisis en datasets públicos." },
-      en: { t: "NEURAL-RMF", d: "Early-warning system for focal epileptic crises: average 47-minute window before onset on public datasets." } },
     { cat: "PORTFOLIO", es: { t: "1,200+ tests automatizados", d: "Ares 555+, Pantheon 397, Helix 67, Momus 163 y más, con métricas publicadas." },
       en: { t: "1,200+ automated tests", d: "Ares 555+, Pantheon 397, Helix 67, Momus 163 and more, with published metrics." } },
     { cat: "CERT", es: { t: "eJPTv2 · Hacking Ético y Ciberseguridad", d: "Certificación en seguridad ofensiva y ciberseguridad." },
@@ -178,8 +161,8 @@
       en: { t: "Data Science – TripleTen", d: "Data science training: ML, statistics, and modeling." } },
     { cat: "CERT", es: { t: "Google Cybersecurity Professional", d: "Certificado profesional de Google en ciberseguridad." },
       en: { t: "Google Cybersecurity Professional", d: "Google professional certificate in cybersecurity." } },
-    { cat: "CERT", es: { t: "AWS Cloud Practitioner — 2026 (en curso)", d: "Fundamentos de AWS Cloud en preparación." },
-      en: { t: "AWS Cloud Practitioner — 2026 (in progress)", d: "AWS Cloud fundamentals currently in preparation." } }
+    { cat: "CERT", es: { t: "AWS Cloud Practitioner — 2026", d: "Certificación aprobada en fundamentos de AWS Cloud." },
+      en: { t: "AWS Cloud Practitioner — 2026", d: "Approved certification in AWS Cloud fundamentals." } }
   ];
 
   /* ---------------- helpers ---------------- */
